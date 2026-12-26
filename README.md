@@ -7,8 +7,13 @@ My daily leet code DSA solution in Java....
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [1480-running-sum-of-1d-array](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
