@@ -21,4 +21,16 @@ My daily leet code DSA solution in Java....
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/1672-richest-customer-wealth) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/0412-fizz-buzz) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/BHAWANI-SINGH-CODE/LeetCode_DSA/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
